@@ -9,7 +9,7 @@ engine = create_engine(settings.DATABASE_URL)
 Session = sessionmaker(bind=engine)
 
 def get_db():
-    session = LocalSession()
+    session = Session()
     try:
         yield session
     finally:
