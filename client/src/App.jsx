@@ -1,11 +1,19 @@
-import React from 'react'
+
+import React from "react";
+import { BrowserRouter } from "react-router-dom";
+
+import UserProvider from "./context/UserContext";
+
+import AppRoutes from "./Routes/AppRoutes";
 
 const App = () => {
-  return (
-    <div>
-      App
-    </div>
-  )
-}
+    return (
+        <BrowserRouter>
+            <UserProvider>
+                    <AppRoutes />
+            </UserProvider>
+        </BrowserRouter>
+    );
+};
 
-export default App
+export default App;
