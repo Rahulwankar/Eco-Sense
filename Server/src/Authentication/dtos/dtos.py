@@ -31,3 +31,20 @@ class CreateAccount(BaseModel):
     )
 
     role: Literal["user", "technician", "admin"]
+
+# Login
+class Login(BaseModel):
+    email: EmailStr
+    password: str
+
+
+# Forgot Password
+class ForgotPassword(BaseModel):
+    email: EmailStr
+
+
+# Reset Password
+class ResetPassword(BaseModel):
+    token: str
+    new_password: str = Field(min_length=8)
+    confirm_password: str
