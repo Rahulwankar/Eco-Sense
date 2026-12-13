@@ -12,6 +12,9 @@ import UserDashboard from '../pages/RoleBasedPages/UserPages/User-Dashboard/User
 import TechnicianDashboard from '../pages/RoleBasedPages/TechnicianPages/Technician-Dashboard/TechnicianDashboard';
 import Unauthorized from '../pages/shared/UnauthorizedPage';
 import NotFound from '../pages/shared/NotFound';
+import LoginPage from '../pages/Authentication/LoginPage';
+import ForgotPasswordPage from "../pages/Authentication/ForgotPasswordPage"
+import ResetPasswordPage from '../pages/Authentication/ResetPassword';
 
 const AppRoutes = () => {
   return (
@@ -21,6 +24,9 @@ const AppRoutes = () => {
           <Route path="/signup" element={<SignupPage/>} />
           <Route path="/verification" element={<VerificationPage/>} />
           <Route path="/createaccount" element={<CreateAccountPage/>} />
+          <Route path="/login" element={<LoginPage/>}/>
+          <Route path="/forgot-password" element={<ForgotPasswordPage/>}/>
+          <Route path="/reset-password" element={<ResetPasswordPage/>}/>
       </Route>
 
       <Route path="/dashboard" element={
