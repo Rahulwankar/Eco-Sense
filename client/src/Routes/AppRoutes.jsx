@@ -15,10 +15,12 @@ import NotFound from '../pages/shared/NotFound';
 import LoginPage from '../pages/Authentication/LoginPage';
 import ForgotPasswordPage from "../pages/Authentication/ForgotPasswordPage"
 import ResetPasswordPage from '../pages/Authentication/ResetPassword';
+import LandingPage from '../pages/LandingPage/LandingPage';
 
 const AppRoutes = () => {
   return (
     <Routes>
+      <Route path="/" element={<LandingPage />} />
 
       <Route element={<AuthenticationLayout/>}>
           <Route path="/signup" element={<SignupPage/>} />
